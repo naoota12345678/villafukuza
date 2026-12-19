@@ -115,7 +115,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a.zoom');i
  lb.querySelector('img').src=a.href;lb.classList.add('on')});
 })();
 (function(){
-var C=window.CALENDAR||{},body=document.getElementById('calBody');
+var C={},body=document.getElementById('calBody');
 var today=new Date(),pad=function(n){return(n<10?'0':'')+n},key=function(y,m,d){return y+'-'+pad(m+1)+'-'+pad(d)};
 var W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 if(body){var y=today.getFullYear(),m=today.getMonth();
@@ -129,7 +129,10 @@ if(body){var y=today.getFullYear(),m=today.getMonth();
   body.innerHTML=h;document.getElementById('calList').innerHTML=list}
  document.getElementById('calPrev').addEventListener('click',function(){m--;if(m<0){m=11;y--}draw()});
  document.getElementById('calNext').addEventListener('click',function(){m++;if(m>11){m=0;y++}draw()});
- draw()}
+ document.getElementById('calTitle').textContent='読み込み中…';
+ fetch('calendar.txt',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+  t.split(/\r?\n/).forEach(function(l){l=l.trim();if(!l||l[0]=='#')return;var m=l.match(/^(\d{4})[-\/](\d{1,2})[-\/](\d{1,2})\s+(\S+)/);if(m)C[m[1]+'-'+pad(+m[2])+'-'+pad(+m[3])]=m[4]=='残り1'||m[4]=='残りわずか'?'残り僅か':m[4]});draw()
+ }).catch(function(){draw();document.getElementById('calList').textContent='空室情報を読み込めませんでした。お電話でお問い合わせください。'})}
 var tm=document.querySelector('.today_schedule');
 if(tm){var s=C[key(today.getFullYear(),today.getMonth(),today.getDate())];tm.textContent=s||'空室あり'}
 })();
