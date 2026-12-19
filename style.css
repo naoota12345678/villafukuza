@@ -1,0 +1,204 @@
+@import url(https://fonts.googleapis.com/css?family=Questrial);
+*{box-sizing:border-box;overflow-wrap:break-word}
+h1,h2,h3,ul,li,dl,dt,dd{margin:0;padding:0;list-style:none;font-weight:normal}
+table{border-collapse:collapse}
+a img{border:none}
+img{max-width:100%}
+a:link,a:visited,a:hover,a:active{text-decoration:none;color:#5f5f5f}
+html{font-size:62.5%;line-height:1.8;font-family:Questrial,"ヒラギノ角ゴ Pro","Hiragino Kaku Gothic Pro",メイリオ,Meiryo,sans-serif}
+body{margin:0;padding:0;background:#fff;font-size:1.4em;color:#5f5f5f;-webkit-font-smoothing:antialiased;overflow-y:scroll}
+svg.ic{width:1em;height:1em;fill:currentColor;vertical-align:middle}
+
+#container{padding-top:var(--hh,121px)}
+#header{position:absolute;left:0;top:0;z-index:1000;width:100%;background:#fff;border-bottom:1px solid #f2f2f2}
+#header h1{font-size:3.2rem;line-height:1.2}
+#header h1 a img{max-width:400px;max-height:80px;vertical-align:bottom}
+#header .site_description{margin:8px 0 0;font-size:1.3rem;line-height:1.4}
+#header>.inner{position:relative;max-width:1000px;margin:0 auto;padding:20px 30px;background:#fff}
+#header>.inner::after{content:"";display:block;clear:both}
+#header .left_column{float:left;width:62%}
+#header .right_column{float:right;width:38%;height:105px;position:relative}
+#header .item{position:absolute;top:50%;transform:translateY(-50%)}
+#header .social_area{right:75px;font-size:2.9rem;line-height:1}
+#header #button_navi{right:0;width:40px;text-align:center;font-size:2.9rem;line-height:1;cursor:pointer;background:none;border:0;color:#5f5f5f;padding:0;z-index:10000}
+
+#navi{display:none;position:fixed;left:0;top:0;width:100%;height:100%;padding:3em;background:rgba(253,253,253,.95);overflow-y:auto;z-index:9999}
+body.navi-open #navi{display:block}
+#navi ul{width:70%;margin:0 auto}
+#navi li{display:block;max-width:800px;margin:5px auto 0;border-radius:2px;text-align:center}
+#navi li:first-child{margin:0 auto}
+#navi li a{display:block;padding:.5em;background:#e7e7e7;border-radius:2px;font-size:2rem;line-height:1.1;color:#8b8b8b}
+#navi li a:hover{background:#c8c8c8}
+#navi li.active{background:#c8c8c8}
+#navi li.active>a{background:transparent;cursor:default}
+#navi .close{position:fixed;right:30px;top:30px;font-size:3rem;background:none;border:0;color:#5f5f5f;cursor:pointer}
+
+#content{position:relative}
+#content>.inner{max-width:1000px;margin:0 auto;padding:0 30px;background:#fff}
+#content h2{display:inline-block;margin:45px 0 50px;font-size:2.6rem;line-height:1}
+
+.today_area>.inner{max-width:1000px;margin:0 auto;padding:50px 30px;text-align:center}
+#footer{position:relative;z-index:2}
+#footer>.inner{max-width:1000px;margin:0 auto;padding:30px 30px 70px;text-align:right}
+#footer a{color:rgba(95,95,95,.8)}
+#footer a:hover{text-decoration:underline}
+
+.totop{position:fixed;right:15px;bottom:15px;z-index:10000;width:44px;height:44px;border:0;padding:0;background:rgba(237,237,237,.8);border-radius:2px;font-size:2.4rem;line-height:44px;color:#5f5f5f;cursor:pointer;visibility:hidden}
+.totop.show{visibility:visible}
+body.navi-open .totop{display:none}
+
+.textfield::after{content:"";display:block;clear:both}
+.textfield img{max-width:100%!important;height:auto!important}
+.textfield p{margin:.5em 0 0}
+.textfield p:first-child{margin:0}
+
+/* top */
+#wrap_slider{position:relative;width:100%;height:500px}
+#slider{position:relative;width:100%;height:500px;overflow:hidden}
+#slider .article{position:absolute;inset:0;background:50% center/cover no-repeat;opacity:0;transition:opacity 1.2s}
+#slider .article.on{opacity:1}
+.dots{position:absolute;left:0;right:0;bottom:10px;text-align:center;z-index:2}
+.dots button{width:20px;height:20px;border:0;background:none;padding:0;cursor:pointer}
+.dots button::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;opacity:.25}
+.dots button.on::before{opacity:.75}
+body#top #content>.inner{padding-top:40px}
+body#top #content>.inner::after{content:"";display:block;clear:both}
+body#top .left_column{float:left;width:58%}
+body#top .right_column{float:right;width:38%}
+body#top .message{margin:8px 0 0}
+body#top .info li{margin:5px 0 0}
+body#top .info li:first-child{margin:0}
+body#top .info li a{display:block;padding:8px;border-radius:2px}
+body#top .info li a:hover{background:#e8e8e8}
+body#top .info .date{display:block;line-height:1;font-size:1.8rem}
+body#top .info .date small{vertical-align:.15em;font-size:1.2rem}
+body#top .info .title{display:block;margin:5px 0 0;line-height:1.4}
+
+/* info */
+body#info .article{margin:4em 0 0}
+body#info .article::after{content:"";display:block;clear:both}
+body#info .article:first-child{margin:0}
+body#info .article .date{float:left;width:180px;margin:0 -180px 0 0;line-height:1.2}
+body#info .article .date .month{font-size:2.4rem}
+body#info .article .date .time{margin:10px 0 0;font-size:2rem}
+body#info .article .body{float:right;width:100%}
+body#info .article .body>.inner{margin:0 0 0 200px}
+body#info .article .body h3{margin:0 0 30px;font-size:2.6rem;line-height:1.2}
+body#info .article .body .photo{float:right;max-width:62%;margin:0 0 1.2em 1.5em}
+body#info .article .body .photo img{border-radius:2px}
+
+/* photo */
+.album{margin:30px 0 0}
+.album:first-child{margin:0}
+.album h3{margin:0 0 15px;font-size:2.2rem;line-height:1.2}
+.album .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.album .thumbs a{display:block;aspect-ratio:1;overflow:hidden}
+.album .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;z-index:20000;padding:40px}
+#lightbox.on{display:flex}
+#lightbox img{max-height:100%;max-width:100%}
+#lightbox button{position:absolute;top:10px;right:15px;font-size:3rem;background:none;border:0;color:rgba(255,255,255,.8);cursor:pointer}
+
+/* calendar */
+.wrap_calendar .navi{text-align:center;font-size:1.6rem}
+.wrap_calendar .navi a{margin:0 .8em}
+.table_calendar{margin:2em 0 0;width:100%;table-layout:fixed}
+.table_calendar th{padding:3px 0;font-size:1.6rem;font-weight:normal}
+.table_calendar th.sun{color:#ffbfbf}
+.table_calendar td{position:relative;height:112px;padding:5px}
+.table_calendar td p.day{height:110px;margin:0;padding:10px;background:#ededed;text-align:right;font-size:3rem;line-height:146px}
+.table_calendar td.sun p.day{background:#ffbfbf}
+.table_calendar td.empty p.day{background:transparent}
+.table_calendar td .mark{position:absolute;left:10px;top:10px;font-size:1.3rem;line-height:1.3}
+.schedule dl.article{margin:3em 0 0}
+.schedule dt.date{margin:0 0 1em;padding:0 0 .9em;border-bottom:1px solid #f2f2f2;font-size:1.8rem;line-height:1}
+.schedule dd{margin:1em 0 0;font-size:1.6rem}
+.schedule dd .category{margin-right:1em;padding:.22em .43em;background:#ededed;border-radius:2px;font-size:1.4rem;font-weight:bold}
+
+/* about */
+body#about .map iframe{width:100%;height:400px;border:0}
+body#about .details{margin:30px 0 0}
+body#about table,body#about tbody,body#about tr,body#about th,body#about td{display:block;text-align:left}
+body#about tr{margin:1.4em 0 0}
+body#about tr::after{content:"";display:block;clear:both}
+body#about tr:first-child{margin:0}
+body#about th{float:left;width:20%;padding:.5em;border:1px solid #ebebeb;border-radius:2px;text-align:center;font-weight:normal;font-size:1.6rem;line-height:1.2;background:#ededed}
+body#about td{float:right;width:75%;padding:.3em;font-size:1.6rem}
+
+/* forms (contact / reservation) */
+.form form{position:relative;width:100%}
+.form .area{position:relative;margin:40px 0 0;padding:0 0 0 210px}
+.form .area:first-child{margin:0}
+.form .area>label,.form .area>.lbl{position:absolute;left:0;top:0;display:block;width:180px;padding:.3em;border:1px solid #ebebeb;border-radius:2px;text-align:center;font-size:1.6rem;background:#ededed}
+.form .requier{margin-left:3px;font-size:2rem;line-height:1;color:#993737}
+.form input[type=text],.form input[type=tel],.form input[type=email],.form textarea{width:70%;background:#fff;border:1px solid #e0e0e0;border-radius:2px;appearance:none;padding:8px;font-size:2rem;font-family:inherit;color:#5f5f5f}
+.form textarea{width:100%;height:180px;padding:5px;font-size:1.8rem;line-height:1.6}
+.form input:focus,.form textarea:focus,.form select:focus{border-color:#ffbfbf;outline:none}
+.form select{padding:7px;background:#fff;border:1px solid #e0e0e0;border-radius:3px;font-size:1.8rem;color:#5f5f5f;font-family:inherit}
+.form .radio{display:block;font-size:1.6rem;margin:0 0 .6em}
+.form .radio input{margin-right:.4em}
+.form .note{font-size:1.4rem;margin-top:1em}
+.form .button_area{margin:40px 0 0;padding:0 0 0 210px}
+.form .button{display:block;width:100%;padding:18px 10px;background:#dbdbdb;border:none;line-height:1;text-align:center;font-size:2rem;color:#5f5f5f;border-radius:4px;appearance:none;cursor:pointer;font-family:inherit}
+.form .button:hover{background:#ffbfbf;color:#5e0808}
+.personal_info{margin:40px 0 0;padding:0 0 0 210px;font-size:1.4rem}
+
+@media screen and (max-width:1040px){#header>.inner,#content>.inner,#footer>.inner{padding-left:20px;padding-right:20px}}
+@media screen and (max-width:800px){
+ #header>.inner,#content>.inner,#footer>.inner{padding-left:10px;padding-right:10px}
+ #header>.inner{padding-top:10px;padding-bottom:10px}
+ #header h1{max-width:75%;margin:0 auto;text-align:center}
+ #header h1 a img{max-width:100%}
+ #header .site_description{max-width:75%;margin:8px auto 0;text-align:center}
+ #header .left_column,#header .right_column{float:none;width:100%}
+ #header .right_column{position:absolute;top:10px;right:10px;width:120px;height:50px}
+ #header .social_area{right:60px}
+ #header #button_navi{right:5px}
+ #content h2{margin:35px 0}
+ #footer>.inner{text-align:center}
+ #wrap_slider,#slider{height:400px}
+ body#top #content>.inner{padding-top:20px}
+ body#top .left_column,body#top .right_column{float:none;width:100%}
+ body#top .message{margin:8px 8px 0}
+ body#top .right_column{margin:20px 0 0}
+ body#info .article .date{width:140px;margin:0 -140px 0 0}
+ body#info .article .body>.inner{margin:0 0 0 160px}
+ .album .thumbs{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:5px}
+ .table_calendar td{height:70px;padding:2px}
+ .table_calendar td p.day{height:70px;padding:3px;font-size:2rem;line-height:102px}
+ .table_calendar td .mark{left:4px;top:4px;font-size:1.1rem}
+}
+@media screen and (max-width:600px){
+ html{font-size:46.875%;line-height:1.6}
+ #header .right_column{top:0;right:0}
+ #content h2{margin:25px 0}
+ #navi ul{width:90%}
+ #navi li{margin-top:10px}
+ #wrap_slider,#slider{height:300px}
+ body#info .article .date{float:none;width:100%;margin:0 0 5px}
+ body#info .article .date div{display:inline}
+ body#info .article .date .month{margin-right:5px;font-size:2.2rem}
+ body#info .article .body{float:none}
+ body#info .article .body>.inner{margin:0}
+ body#info .article .body h3{margin:0 0 20px}
+ body#info .article .body .photo{float:none;max-width:100%;margin:0 0 20px}
+ body#about .map iframe{height:240px}
+ body#about th,body#about td{float:none;width:100%;text-align:left}
+ body#about th{font-weight:bold}
+ .form .area,.form .button_area,.personal_info{padding:0}
+ .form .area>label,.form .area>.lbl{position:static;width:100%;margin:0 0 10px;text-align:left;font-weight:bold}
+ .form input[type=text],.form input[type=tel],.form input[type=email]{width:100%}
+}
+@media (prefers-reduced-motion:reduce){#slider .article{transition:none}}
+.book-btn{display:block;max-width:480px;margin:10px auto 30px;padding:18px 10px;background:#5f5f5f;color:#fff!important;text-align:center;font-size:2rem;line-height:1;border-radius:4px}
+.book-btn:hover{background:#ffbfbf;color:#5e0808!important}
+.plans{margin:0 0 30px}
+.plans h3{font-size:2rem;margin:0 0 10px}
+.plans li{padding:10px 12px;border-bottom:1px solid #f2f2f2;font-size:1.6rem}
+.wrap_calendar .navi button{background:none;border:0;font-size:2rem;color:#5f5f5f;cursor:pointer;padding:4px 14px;font-family:inherit}
+.wrap_calendar .navi span{font-size:2rem;margin:0 .5em}
+.table_calendar td .mark{font-size:1.6rem;font-weight:bold}
+.table_calendar td.full p.day{color:#b0b0b0}
+.calnote{font-size:1.3rem;text-align:right;margin:6px 0 0}
+.form input[type=date]{padding:8px;font-size:2rem;border:1px solid #e0e0e0;border-radius:2px;font-family:inherit;color:#5f5f5f;background:#fff}
+.plan-h{font-size:2.2rem;margin:50px 0 15px}
